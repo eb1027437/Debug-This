@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Desktop\\debugThis\\debugThis.csproj": {}
+    "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Documents\\GitHub\\Debug-This\\debugThis.csproj": {}
   },
   "projects": {
-    "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Desktop\\debugThis\\debugThis.csproj": {
+    "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Documents\\GitHub\\Debug-This\\debugThis.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Desktop\\debugThis\\debugThis.csproj",
+        "projectUniqueName": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Documents\\GitHub\\Debug-This\\debugThis.csproj",
         "projectName": "debugThis",
-        "projectPath": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Desktop\\debugThis\\debugThis.csproj",
+        "projectPath": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Documents\\GitHub\\Debug-This\\debugThis.csproj",
         "packagesPath": "C:\\Users\\eb1027437\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Desktop\\debugThis\\obj\\",
+        "outputPath": "C:\\Users\\eb1027437\\OneDrive - Ozarks Technical Community College\\Documents\\GitHub\\Debug-This\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
